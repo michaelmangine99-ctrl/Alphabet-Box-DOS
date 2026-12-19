@@ -41,7 +41,8 @@ Browse [the documentation](docs/Home.md), [installation](docs/Installation.md), 
 
 ## Screenshots
 
-A genuine gameplay capture is still pending DOS runtime verification. Any mockups will be explicitly labelled as illustrations.
+<img width="637" height="431" alt="Alphabet Box Dos Edition" src="https://github.com/user-attachments/assets/2cc5f0c0-e529-450e-9343-804da2742242" />
+
 
 ## Credits
 
