@@ -46,6 +46,6 @@ Browse [the documentation](docs/Home.md), [installation](docs/Installation.md), 
 
 ## Credits
 
-Alphabet Box / FUN OS concept and DOS Dictionary Edition: Michael Mangine.
+Alphabet Box / Glyphjet OS concept and DOS Dictionary Edition: Michael Mangine.
 
 No software warranty is provided. Dictionary content licensing should be reviewed before third-party redistribution.
