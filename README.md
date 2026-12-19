@@ -1,6 +1,6 @@
 # Alphabet Box 2.0 — DOS Dictionary Edition
 
-A retro 16-bit DOS word-catching game, based on **Alphabet Box** for FUN OS.
+A retro 16-bit DOS word-catching game, based on **Alphabet Box** for Glyphjet OS.
 
 **Dictionary Edition** picks randomly from **111,493 unique word puzzles** extracted from the supplied English dictionary. Catch the falling yellow letters needed to reveal the mystery word while avoiding red `O` bombs.
 
