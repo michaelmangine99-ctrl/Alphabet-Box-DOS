@@ -174,9 +174,6 @@ skipletter:
  inc bx
  inc cx
  jmp findletter
-picked:
- mov al,[bx]
- mov [si+4],al
 catchdone:
  pop cx
 nextobj:
@@ -245,6 +242,9 @@ picknext:
  inc bx
  inc cx
  jmp pickloop
+picked:
+ mov al,[bx]
+ mov [si+4],al
 redraw:
  call draw
  jmp loopgame
@@ -343,7 +343,6 @@ hidden:
  call puts
  mov di,4*160+28
  mov si,offset box3
- mov ah,7
  call puts
  mov si,offset objects
  mov cx,6

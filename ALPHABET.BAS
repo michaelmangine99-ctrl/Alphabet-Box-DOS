@@ -16,8 +16,8 @@ PRINT : PRINT "Press Enter to play."
 GOSUB WaitEnter
 DO
     recordNum& = CLNG(INT(RND * wordCount&))
-    GET #1, recordNum& * 32 + 1, record$
-    word$ = LEFT$(record$, INSTR(record$, CHR$(0)) - 1)
+GET #1, recordNum& * 32 + 1, record$
+word$ = LEFT$(record$, INSTR(record$, CHR$(0)) - 1)
     remaining = LEN(word$): player = 22: result = 0: spawn = 1
     FOR i = 1 TO 32: filled(i) = 0: NEXT i
     FOR i = 1 TO 6
